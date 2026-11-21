@@ -22,7 +22,7 @@ h1 {
 }
 
 h2 {
-    @include mixins.font(6rem, [], 125%);
+    @include mixins.font(6rem, 125%);
     font-style: italic;
     #mobile & {
         font-style: normal;
@@ -33,38 +33,27 @@ h2 {
 }
 
 h3 {
-    @include mixins.font(2.4rem, [], 125%);
+    @include mixins.font(2.4rem, 125%);
 }
 
 .medium {
-    @include mixins.font(1.6rem, 400, 150%);
+    @include mixins.font(1.6rem, 150%, 400);
 }
 
 .caption {
-    @include mixins.font(1rem, [], 140%);
+    @include mixins.font(1rem, 140%);
 }
 
 a, .link-and-button {
-    @include mixins.font(1.6rem, [], 150%);
+    @include mixins.font(1.6rem, 150%);
+    color: variables.$text-primary;
 }
 
 .burger-link {
-    @include mixins.font(3.2rem, [], 125%);
+    @include mixins.font(3.2rem, 125%);
 }
 
-a {
-    &:link,
-    &:visited {
-        color: inherit;
-        text-decoration: none;
-    }
-    &:hover,
-    &:active {
-        text-decoration: underline;
-    }
-}
-
-.hero, footer {
+.header__offer, footer {
     color: variables.$text-inverse;
     & .accent {
         color: variables.$text-accent;

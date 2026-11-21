@@ -14,13 +14,14 @@
 @use "themes/theme";
 
 //Layouts
+@use "layouts/skeleton";
 @use "layouts/wrapper";
-@use "layouts/header";
+
 @use "layouts/grid";
 
 
 //Components
-
+@use "components/header";
 @use "components/slider";
 @use "components/footer";
 @use "components/modals";

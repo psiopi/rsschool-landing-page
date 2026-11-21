@@ -1,4 +1,4 @@
-@mixin font($size, $weight: 600, $height) {
+@mixin font($size, $height, $weight: 600) {
     font-size: $size;
     font-weight: $weight;
     line-height:  $height;

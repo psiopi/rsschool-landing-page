@@ -10,9 +10,19 @@
 </head>
 <body>
     <header class="header">
-        <div class="wrapper">
+        <div class="wrapper header__wrapper">
+            <div class="header__offer">
+                <div class="offer">
+                    <h1><span class="accent">Enjoy</span> premium coffee at our charming cafe</h1>
+                    <p>With its inviting atmosphere and delicious coffee options, the Coffee House Resource is a popular destination for coffee lovers and those seeking a warm and inviting space to enjoy their favorite beverage.</p>
+                    <a href="./menu.html" class="actions__menu-button">
+                        <p class="menu-button__title">Menu</p>
+                        <object data="./img/icons/coffee-cup.svg" type="image/svg+xml" class="menu-button__icon"></object>
+                    </a>
+                </div>
+            </div>
             <div class="header__menu">
-                <a href="./img/logo.svg" class="menu__logo">
+                <a href="#" class="menu__logo">
                     <object class="logo" data="./img/logo.svg" type="image/svg+xml"></object>
                 </a>
                 <nav class="menu__navigation">
@@ -28,35 +38,58 @@
                         <button class="button-theme button-theme__light button-theme_on"><object class="icon-theme icon-theme-sun" data="./img/icons/Sun.svg" type="image/svg+xml"></object></button>
                         <button class="button-theme button-theme__dark"><object class="icon-theme icon-theme-moon" data="./img/icons/Moon.svg" type="image/svg+xml"></object></button>
                     </div>
-                    <a href="./menu.html" class="actions__menu-button">
-                        <p class="menu-button_title">Menu</p>
-                        <object data="./img/coffee-cup.svg" type="image/svg+xml" class="menu-button_icon"></object>
+                    <a href="./menu.html" class="actions__menu-link">
+                        <span class="menu-button__title">Menu</span>
+                        <object data="./img/icons/coffee-cup.svg" type="image/svg+xml" class="menu-button__icon"></object>
                     </a>
-                    <span class="actions__burger-sign"></span>
+                    <span class="actions__burger-sign">ToDO</span>
                 </div>
             </div>
         </div>
     </header>
 
-    <section class="hero">
-        <div class="wrapper">
-            <div class="offer">
-                <h1><span class="accent">Enjoy</span> premium coffee at our charming cafe</h1>
-                <p>With its inviting atmosphere and delicious coffee options, the Coffee House Resource is a popular destination for coffee lovers and those seeking a warm and inviting space to enjoy their favorite beverage.</p>
-                <a href="./menu.html" class="actions__menu-button">
-                    <p class="menu-button_title">Menu</p>
-                    <object data="./img/coffee-cup.svg" type="image/svg+xml" class="menu-button_icon"></object>
-                </a>
-            </div>
+    <!-- <section class="hero">
+        <div class="wrapper hero__wrapper">
+            
         </div>
-    </section>
+    </section> -->
 
     <section id="products" class="products">
         <div class="wrapper">
             <h2>Choose your <span class="accent">favorite</span> coffee</h2>
             <div class="slider">
-                <div class="slides"></div>
-                <div class="controls"></div>
+                <div class="slider__body">
+                    <button class="slider__button-prev"></button>
+        <!-- 1st slide -->
+                    <div class="slider__slide first__slide">
+                        <img class="slider__img" src="./img/coffee-slider-1.png" alt="Smores Frappuccino">
+                        <div class="slider__description">
+                            <h3 class="slider__tittle">S’mores Frappuccino</h3>
+                            <p class="slider__content">This new drink takes an espresso and mixes it with brown sugar and cinnamon before being topped with oat milk.</p>
+                            <h3 class="slider__price">$5.50</h3>
+                        </div>
+                    </div>
+        <!-- 2nd slide -->
+                    <div class="slider__slide second__slide">
+                        <img class="slider__img" src="./img/coffee-slider-2.png" alt="Caramel Macchiato">
+                        <div class="slider__description">
+                            <h3 class="slider__tittle">Caramel Macchiato</h3>
+                            <p class="slider__content">Fragrant and unique classic espresso with rich caramel-peanut syrup, with cream under whipped thick foam.</p>
+                            <h3 class="slider__price">$5.00</h3>
+                        </div>
+                    </div>
+        <!-- 3rd slide -->
+                    <div class="slider__slide third__slide">
+                        <img class="slider__img" src="./img/coffee-slider-3.png" alt="Ice coffee">
+                        <div class="slider__description">
+                            <h3 class="slider__tittle">Ice coffee</h3>
+                            <p class="slider__content">A popular summer drink that tones and invigorates. Prepared from coffee, milk and ice.</p>
+                            <h3 class="slider__price">$4.50</h3>
+                        </div>
+                    </div>
+                    <button class="slider__button-next"></button>
+                </div>
+                <div class="slider__controls"></div>
             </div>
         </div>
     </section>
