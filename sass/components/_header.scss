@@ -1,13 +1,10 @@
 
 @use "../abstracts/variables";
 
-.header {
-    margin: 20px 0;
-}
-
 .header__wrapper {
     display: flex;
     flex-direction: column;
+    gap: 20px;
 }
 
 .header__offer {
@@ -155,8 +152,8 @@
     width: 2rem;
     height: 2rem;
     margin-left: 0.8rem;
-    padding-top: 0.5rem;
     pointer-events: none;
+    vertical-align: -5%;
 }
 
 .actions__burger-sign {

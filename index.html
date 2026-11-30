@@ -14,7 +14,7 @@
             <div class="header__offer">
                 <div class="offer">
                     <h1><span class="accent">Enjoy</span> premium coffee at our charming cafe</h1>
-                    <p>With its inviting atmosphere and delicious coffee options, the Coffee House Resource is a popular destination for coffee lovers and those seeking a warm and inviting space to enjoy their favorite beverage.</p>
+                    <p class="medium">With its inviting atmosphere and delicious coffee options, the Coffee House Resource is a popular destination for coffee lovers and those seeking a warm and inviting space to enjoy their favorite beverage.</p>
                     <a href="./menu.html" class="actions__menu-button">
                         <p class="menu-button__title">Menu</p>
                         <object data="./img/icons/coffee-cup.svg" type="image/svg+xml" class="menu-button__icon"></object>
@@ -48,48 +48,57 @@
         </div>
     </header>
 
-    <!-- <section class="hero">
-        <div class="wrapper hero__wrapper">
-            
-        </div>
-    </section> -->
-
     <section id="products" class="products">
         <div class="wrapper">
-            <h2>Choose your <span class="accent">favorite</span> coffee</h2>
+            <h2 class="products__title">Choose your <span class="accent">favorite</span> coffee</h2>
             <div class="slider">
-                <div class="slider__body">
-                    <button class="slider__button-prev"></button>
-        <!-- 1st slide -->
-                    <div class="slider__slide first__slide">
-                        <img class="slider__img" src="./img/coffee-slider-1.png" alt="Smores Frappuccino">
-                        <div class="slider__description">
-                            <h3 class="slider__tittle">S’mores Frappuccino</h3>
-                            <p class="slider__content">This new drink takes an espresso and mixes it with brown sugar and cinnamon before being topped with oat milk.</p>
-                            <h3 class="slider__price">$5.50</h3>
+                <div class="slider__container">
+                    <input type="radio" name="point" id="slide1" class="slider__input" checked autocomplete="off">
+                    <input type="radio" name="point" id="slide2" class="slider__input" autocomplete="off">
+                    <input type="radio" name="point" id="slide3" class="slider__input" autocomplete="off">
+                    <div class="slider__body">
+                        <button class="slider__button-prev" type="button">
+                            <div class="button-prev__body"></div>   
+                        </button>
+                        <div class="slider__body-slides">
+                <!-- 1st slide -->
+                            <div class="slider__slide slide1">
+                                <img class="slider__img" src="./img/coffee-slider-1.png" alt="Smores Frappuccino">
+                                <div class="slider__description">
+                                    <h3 class="slider__title">S’mores Frappuccino</h3>
+                                    <p class="slider__content medium">This new drink takes an espresso and mixes it with brown sugar and cinnamon before being topped with oat milk.</p>
+                                    <h3 class="slider__price">$5.50</h3>
+                                </div>
+                            </div>
+                <!-- 2nd slide -->
+                            <div class="slider__slide slide2">
+                                <img class="slider__img" src="./img/coffee-slider-2.png" alt="Caramel Macchiato">
+                                <div class="slider__description">
+                                    <h3 class="slider__title">Caramel Macchiato</h3>
+                                    <p class="slider__content medium">Fragrant and unique classic espresso with rich caramel-peanut syrup, with cream under whipped thick foam.</p>
+                                    <h3 class="slider__price">$5.00</h3>
+                                </div>
+                            </div>
+                <!-- 3rd slide -->
+                            <div class="slider__slide slide3">
+                                <img class="slider__img" src="./img/coffee-slider-3.png" alt="Ice coffee">
+                                <div class="slider__description">
+                                    <h3 class="slider__title">Ice coffee</h3>
+                                    <p class="slider__content medium">A popular summer drink that tones and invigorates. Prepared from coffee, milk and ice.</p>
+                                    <h3 class="slider__price">$4.50</h3>
+                                </div>
+                            </div>
                         </div>
+                        <button class="slider__button-next" type="button">
+                            <div class="button-next__body"></div>
+                        </button>
                     </div>
-        <!-- 2nd slide -->
-                    <div class="slider__slide second__slide">
-                        <img class="slider__img" src="./img/coffee-slider-2.png" alt="Caramel Macchiato">
-                        <div class="slider__description">
-                            <h3 class="slider__tittle">Caramel Macchiato</h3>
-                            <p class="slider__content">Fragrant and unique classic espresso with rich caramel-peanut syrup, with cream under whipped thick foam.</p>
-                            <h3 class="slider__price">$5.00</h3>
-                        </div>
-                    </div>
-        <!-- 3rd slide -->
-                    <div class="slider__slide third__slide">
-                        <img class="slider__img" src="./img/coffee-slider-3.png" alt="Ice coffee">
-                        <div class="slider__description">
-                            <h3 class="slider__tittle">Ice coffee</h3>
-                            <p class="slider__content">A popular summer drink that tones and invigorates. Prepared from coffee, milk and ice.</p>
-                            <h3 class="slider__price">$4.50</h3>
-                        </div>
-                    </div>
-                    <button class="slider__button-next"></button>
+                    <div class="slider__controls">
+                    <label for="slide1" class="slider__control-element"></label>
+                    <label for="slide2" class="slider__control-element"></label>
+                    <label for="slide3" class="slider__control-element"></label>
                 </div>
-                <div class="slider__controls"></div>
+                </div>
             </div>
         </div>
     </section>
@@ -159,6 +168,5 @@
             </div>
         </div>
     </footer>
-
 </body>
 </html>

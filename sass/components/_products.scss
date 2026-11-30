@@ -1,0 +1,200 @@
+@use "../abstracts/variables";
+
+.products__title {
+    text-align: center;
+}
+
+.slider__container {
+    
+    & input {
+        // display: none;
+    }
+}
+
+.slider__body {
+    margin: 40px auto;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    flex-wrap: nowrap;
+}
+
+.slider__button-prev {
+    display: block;
+    cursor: pointer;
+    // position: relative;
+    flex-shrink: 0;
+    align-self: center;
+    width: 60px;
+    height: 60px;
+    border: 1px solid variables.$border-inverse;
+    border-radius: 50%;
+    background-color: transparent;
+}
+
+.button-prev__body {
+    position: relative;
+    width: 14px;
+    height: 1px;
+    background-color: variables.$border-inverse;
+    border-radius: 1px;
+    margin: 0 auto;
+    &::before {
+        content: '';
+        position: absolute;
+        width: 10px;
+        height: 1px;
+        top: 3.5px;
+        right: 5px;
+        border-radius: 999px;
+        background-color: variables.$border-inverse;
+        transform: rotate(45deg);
+    }
+    &::after {
+        content: '';
+        position: absolute;
+        width: 10px;
+        height: 1px;
+        top: -3.5px;
+        right: 5px;
+        border-radius: 999px;
+        background-color: variables.$border-inverse;
+        transform: rotate(-45deg);
+    }
+}
+
+.slider__body-slides {
+    width: 48.0rem;
+    height: 64.0rem;
+    position: relative;
+    // overflow: hidden;
+}
+
+.slider__slide {
+    width: inherit;
+    height: inherit;
+    position: absolute;
+    // overflow: hidden;
+    z-index: 0;
+    opacity: 0;
+}
+
+#slide1:checked ~ .slider__body .slide1,
+#slide2:checked ~ .slider__body .slide2,
+#slide3:checked ~ .slider__body .slide3 {
+    opacity: 1;
+    z-index: 1;
+}
+
+#slide1:checked ~ .slider__controls label:nth-of-type(1),
+#slide2:checked ~ .slider__controls label:nth-of-type(2),
+#slide3:checked ~ .slider__controls label:nth-of-type(3) {
+    background-color: variables.$border-inverse;
+}
+
+.slider__img {
+    width: inherit;
+    height: 48.0rem;
+    margin-bottom: 4.0rem;
+    
+
+}
+
+.slider__description {
+    width: 480px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    & > * {
+        text-align: center;
+        margin: 0;
+        padding: 0;
+    }
+}
+
+
+.slider__button-next {
+    display: block;
+    cursor: pointer;
+    // position: relative;
+    flex-shrink: 0;
+    align-self: center;
+    width: 60px;
+    height: 60px;
+    border: 1px solid variables.$border-inverse;
+    border-radius: 50%;
+    background-color: transparent;
+}
+
+.button-next__body {
+    position: relative;
+    width: 14px;
+    height: 1px;
+    background-color: variables.$border-inverse;
+    border-radius: 1px;
+    margin: 0 auto;
+    &::before {
+        content: '';
+        position: absolute;
+        width: 10px;
+        height: 1px;
+        top: -3.5px;
+        right: -2px;
+        border-radius: 999px;
+        background-color: variables.$border-inverse;
+        transform: rotate(45deg);
+    }
+    &::after {
+        content: '';
+        position: absolute;
+        width: 10px;
+        height: 1px;
+        top: 3.5px;
+        right: -2px;
+        border-radius: 999px;
+        background-color: variables.$border-inverse;
+        transform: rotate(-45deg);
+    }
+}
+
+.slider__controls {
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    width: 14.4rem;
+}
+
+.slider__control-element {
+    cursor: pointer;
+    width: 4rem;
+    height: 0.4rem;
+    border-radius: 0.4rem;
+    background-color: variables.$border-primary;
+    transition: all 0.5s;
+    
+    &:hover {
+        transform: scale(1.5);
+    }
+
+}
+
+
+
+
+//products
+// products__title
+//slider
+// slider__container
+// slider__button-prev
+//button-prev__body
+// slider__slide slide1 slide2 slide3
+// slider__img
+// slider__description
+// slider__title
+// slider__content
+// slider__price
+// slider__button-next
+// slider__controls
+
