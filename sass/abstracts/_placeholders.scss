@@ -1,3 +1,23 @@
+@use "../abstracts/variables";
+
 %font-primary {
     font-family: 'Inter', Verdana, sans-serif;
+}
+
+%button-body {
+    position: relative;
+    width: 14px;
+    height: 1px;
+    background-color: variables.$border-inverse;
+    border-radius: 1px;
+    margin: 0 auto;
+}
+
+%button-body-add {
+    content: '';
+    position: absolute;
+    width: 10px;
+    height: 1px;
+    border-radius: 999px;
+    background-color: variables.$border-inverse;
 }

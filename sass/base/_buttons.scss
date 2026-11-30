@@ -1,0 +1,48 @@
+@use "../abstracts/variables";
+@use "../abstracts/placeholders";
+
+.slider__button-prev, 
+.slider__button-next {
+    display: block;
+    cursor: pointer;
+    // position: relative;
+    flex-shrink: 0;
+    align-self: center;
+    width: 60px;
+    height: 60px;
+    border: 1px solid variables.$border-inverse;
+    border-radius: 50%;
+    background-color: transparent;
+}
+
+.button-prev__body {
+    @extend %button-body;
+    &::before {
+        @extend %button-body-add;
+        top: 3.5px;
+        right: 5px;
+        transform: rotate(45deg);
+    }
+    &::after {
+        @extend %button-body-add;
+        top: -3.5px;
+        right: 5px;
+        transform: rotate(-45deg);
+    }
+}
+
+.button-next__body {
+    @extend %button-body;
+    &::before {
+        @extend %button-body-add;
+        top: -3.5px;
+        right: -2px;
+        transform: rotate(45deg);
+    }
+    &::after {
+        @extend %button-body-add;
+        top: 3.5px;
+        right: -2px;
+        transform: rotate(-45deg);
+    }
+}
