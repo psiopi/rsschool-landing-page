@@ -728,4 +728,50 @@ h2 {
   grid-row: span 2;
 }
 
+.mobile-app__offer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  column-gap: 10rem;
+}
+
+.mobile-app__content {
+  margin: auto 0;
+}
+.mobile-app__content > *:nth-child(n+2) {
+  margin-top: 4rem;
+}
+
+.button-store {
+  min-width: 20rem;
+  height: 6.4rem;
+  padding: 0 2rem;
+  background-color: transparent;
+  border: 0.1em solid #665f55;
+  border-radius: 3.2em;
+  text-decoration: none;
+  display: inline-flex;
+  flex-direction: row;
+  gap: 0.8em;
+  justify-content: flex-start;
+  align-items: center;
+}
+.button-store:nth-child(n+2) {
+  margin-left: 2rem;
+}
+
+.button-store__icon {
+  width: 3.6rem;
+  height: 3.6rem;
+}
+
+.button-store__description {
+  margin: 0;
+  padding: 0;
+}
+.button-store__description > * {
+  margin: 0;
+  padding: 0;
+}
+
 /*# sourceMappingURL=style.css.map */

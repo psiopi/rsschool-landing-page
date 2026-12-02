@@ -1,0 +1,60 @@
+@use "../abstracts/variables";
+
+.mobile-app__offer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    column-gap: 10.0rem;
+}
+
+.mobile-app__content {
+    margin: auto 0;
+    & > *:nth-child(n + 2) {
+        margin-top: 4rem;
+    }
+}
+
+.button-store {
+    min-width: 20.0rem;
+    height: 6.4rem;
+    padding: 0 2rem;
+    background-color: transparent;
+    border: 0.1em solid variables.$border-inverse;
+    border-radius: 3.2em;
+    text-decoration: none;
+    display: inline-flex;
+    flex-direction: row;
+    gap: 0.8em;
+    justify-content: flex-start;
+    align-items: center;
+    &:nth-child(n + 2) {
+        margin-left: 2rem;
+    }
+}
+
+.button-store__icon {
+    width: 3.6rem;
+    height: 3.6rem;
+
+}
+
+.button-store__description {
+    margin: 0;
+    padding: 0;
+    & > * {
+        margin: 0;
+        padding: 0;
+    }
+}
+
+// id="mobile"  mobile-app
+// mobile-app__offer
+// mobile-app__content
+// accent
+// mobile-app__buttons
+// button-store
+// button-store__svg
+// button-store__description
+// caption
+// link-and-button
+// mobile-app__ad
