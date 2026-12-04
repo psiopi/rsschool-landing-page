@@ -10,8 +10,8 @@
 </head>
 <body>
     <header class="header">
-        <div class="wrapper header__wrapper">
-            <div class="header__offer">
+        <div class="header__wrapper wrapper">
+            <div class="header__container container">
                 <div class="offer">
                     <h1><span class="accent">Enjoy</span> premium coffee at our charming cafe</h1>
                     <p class="medium">With its inviting atmosphere and delicious coffee options, the Coffee House Resource is a popular destination for coffee lovers and those seeking a warm and inviting space to enjoy their favorite beverage.</p>
@@ -149,36 +149,46 @@
         </div>
     </section>
 
-    <footer id="contact">
+    <footer id="contact" class="footer">
         <div class="wrapper">
-            <div class="welcome-social">
-                <h2>Sir, Savor, Smile.<br><span class="accent">It's coffee time!</span></h2>
-                <object data="./img/icons/twitter.svg" type="image/svg+xml" class="social"></object>
-                <object data="./img/icons/instagram.svg" type="image/svg+xml" class="social"></object>
-                <object data="./img/icons/facebook.svg" type="image/svg+xml" class="social"></object>
-            </div>
-            <div class="contact">
-                <h3 class="contact__title">Contact us</h3>
-                <ul class="contact__links">
-                    <li>
+            <div class="footer__container container">
+                <div class="offer">
+                    <h2>Sir, Savor, Smile.<br><span class="accent">It's coffee time!</span></h2>
+                    <div class="social">
+                        <a class="social__icon" href="#" target="_blank">
+                            <object data="./img/icons/twitter.svg" type="image/svg+xml" class="social__svg">twitter</object>
+                        </a>
+                        <a class="social__icon" href="#" target="_blank">
+                            <object data="./img/icons/instagram.svg" type="image/svg+xml" class="social__svg">instagram</object>
+                        </a>
+                        <a class="social__icon" href="#" target="_">
+                            <object data="./img/icons/facebook.svg" type="image/svg+xml" class="social__svg">facebook</object>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact offer">
+                    <h3 class="contacts__title">Contact us</h3>
+                    <ul class="contacts__items">
                         <li>
-                        <a href="https://www.google.com/maps/?q=44.1788906,19.7382929" target="_blank">
-                            <object data="./img/icons/pin-alt.svg" type="image/svg+xml" class="contact__link"></object>
-                            8558 Green Rd., LA
-                        </a>
-                    </li>
-                        <a href="tel:+16035550123">
-                            <object data="./img/icons/phone.svg" type="image/svg+xml" class="contact__link"></object>
-                            +1(603)555-0123
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://calendar.google.com" target="_blank" rel="noopener noreferrer">
-                            <object data="./img/icons/clock.svg" type="image/svg+xml" class="contact__link"></object>
-                            Mon–Sat: 9:00–23:00
-                        </a>
-                    </li>
-                </ul>
+                            <a class="contact__link" href="https://www.google.com/maps/?q=44.1788906,19.7382929" target="_blank">
+                                <object data="./img/icons/pin-alt.svg" type="image/svg+xml"></object>
+                                <span>8558 Green Rd., LA</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="contact__link" href="tel:+16035550123">
+                                <object data="./img/icons/phone.svg" type="image/svg+xml"></object>
+                                <span>+1(603)555-0123</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="contact__link" href="https://calendar.google.com" target="_blank" rel="noopener noreferrer">
+                                <object data="./img/icons/clock.svg" type="image/svg+xml"></object>
+                                <span>Mon–Sat: 9:00–23:00</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
             </div>
         </div>
     </footer>

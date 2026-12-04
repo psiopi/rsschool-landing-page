@@ -19,21 +19,28 @@ body {
 
 h1 {
     @include mixins.font($size: 7.2rem, $height: 105%);
+    margin: 0;
+    padding: 0;
 }
 
 h2 {
+    margin: 0;
+    padding: 0;
     @include mixins.font(6rem, 125%);
     font-style: italic;
     #mobile & {
         font-style: normal;
     }
-    & .accent {
-        color: variables.$text-accent;
-    }
 }
 
 h3 {
+    margin: 0;
+    padding: 0;
     @include mixins.font(2.4rem, 125%);
+}
+
+.accent {
+    color: variables.$text-accent;
 }
 
 .medium {
@@ -53,9 +60,18 @@ a, .link-and-button {
     @include mixins.font(3.2rem, 125%);
 }
 
-.header__offer, footer {
+.container {
     color: variables.$text-inverse;
-    & .accent {
-        color: variables.$text-accent;
+    border-radius: 4.0rem;
+    padding: 10.0rem;
+    
+}
+
+.offer {
+    width: 53.0rem;
+    
+    & > *:nth-child(n + 2) {
+        margin: 4.0rem 0 0 0;
+        padding: 0;
     }
 }

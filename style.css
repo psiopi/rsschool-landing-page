@@ -361,9 +361,13 @@ h1 {
   font-size: 7.2rem;
   font-weight: 600;
   line-height: 105%;
+  margin: 0;
+  padding: 0;
 }
 
 h2 {
+  margin: 0;
+  padding: 0;
   font-size: 6rem;
   font-weight: 600;
   line-height: 125%;
@@ -372,14 +376,17 @@ h2 {
 #mobile h2 {
   font-style: normal;
 }
-h2 .accent {
-  color: #b0907a;
-}
 
 h3 {
+  margin: 0;
+  padding: 0;
   font-size: 2.4rem;
   font-weight: 600;
   line-height: 125%;
+}
+
+.accent {
+  color: #b0907a;
 }
 
 .medium {
@@ -407,11 +414,18 @@ a, .link-and-button {
   line-height: 125%;
 }
 
-.header__offer, footer {
+.container {
   color: #e1d4c9;
+  border-radius: 4rem;
+  padding: 10rem;
 }
-.header__offer .accent, footer .accent {
-  color: #b0907a;
+
+.offer {
+  width: 53rem;
+}
+.offer > *:nth-child(n+2) {
+  margin: 4rem 0 0 0;
+  padding: 0;
 }
 
 .slider__button-prev,
@@ -472,20 +486,10 @@ h2 {
   gap: 20px;
 }
 
-.header__offer {
+.header__container {
   order: 2;
   background-image: url(../../img/img-hero.png);
-  border-radius: 30px;
-  height: 64.4rem;
   background-position: center center;
-}
-
-.offer {
-  margin: 100px;
-  max-width: 530px;
-}
-.offer > * {
-  margin: 40px 0;
 }
 
 .actions__menu-button {
@@ -772,6 +776,60 @@ h2 {
 .button-store__description > * {
   margin: 0;
   padding: 0;
+}
+
+.footer__container {
+  background-color: #665F55;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10rem;
+}
+
+.social {
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  gap: 1.2rem;
+}
+
+.social__icon {
+  width: 6rem;
+  height: 6rem;
+  border: 0.1rem solid #c1b6ad;
+  border-radius: 50%;
+  position: relative;
+}
+
+.social__svg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.contacts__items > * {
+  list-style: none;
+}
+.contacts__items > *:nth-child(n+2) {
+  margin-top: 1.6rem;
+}
+
+.contact__link {
+  text-decoration: none;
+  color: #e1d4c9;
+}
+.contact__link > * {
+  display: inline-block;
+}
+.contact__link > :first-child {
+  width: 2rem;
+  height: 2rem;
+  margin: 0 0.8rem 0 0;
+  pointer-events: none;
+  vertical-align: baseline;
 }
 
 /*# sourceMappingURL=style.css.map */

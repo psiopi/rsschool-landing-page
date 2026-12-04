@@ -7,22 +7,16 @@
     gap: 20px;
 }
 
-.header__offer {
+.header__container {
     order: 2;
     background-image: url(../../img/img-hero.png);
-    border-radius: 30px;
-    height: 64.4rem;
+    
+    // height: 64.4rem;
     background-position: center center;
     // background-size: cover;
 }
 
-.offer {
-    margin: 100px;
-    max-width: 530px;
-    & > * {
-        margin: 40px 0;
-    }
-}
+
 
 .actions__menu-button {
     display: block;
