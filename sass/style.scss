@@ -5,20 +5,18 @@
 @use "abstracts/placeholders";
 @use "abstracts/mixins";
 
+//Theme
+@use "themes/theme";
 
 //Base
 @use "base/base";
 @use "base/buttons";
-
-//Theme
-@use "themes/theme";
 
 //Layouts
 @use "layouts/skeleton";
 @use "layouts/wrapper";
 
 @use "layouts/grid";
-
 
 //Components
 @use "components/header";

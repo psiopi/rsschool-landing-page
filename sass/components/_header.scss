@@ -24,7 +24,7 @@
     $height: 64px;
     height: $height;
     border-radius: calc($height/2);
-    background-color: variables.$bacground-page;
+    background-color: var(--background-page);
 
     text-decoration: none;
     text-align: center;
@@ -32,11 +32,11 @@
     & > * {
         display: inline-block;
     }
-    & > object {
+    & > svg {
         display: none;
     }
     &:hover {
-        & > object {
+        & > svg {
             display: inline-block;
         }
     }
@@ -51,8 +51,8 @@
 
 
 .logo {
-    width: 100px;
-    height: 60px;
+    width: 10rem;
+    height: 6rem;
     pointer-events: none;
 }
 
@@ -84,51 +84,7 @@
     gap: 2.4rem;
 }
 
-.actions__pagination-buttons-theme {
-    margin: 0;
-    padding: 3px;
-    width: 8.8rem;
-    $height: 4.4rem;
-    height: $height;
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-    border: 0.1rem solid variables.$border-primary;
-    border-radius: calc(($height)/2);
-}
 
-.button-theme {
-    width: 3.6rem;
-    height: 3.6rem;
-    background-color: transparent;
-    border: none;
-    position: relative;
-}
-
-.button-theme_on {
-    background-color: variables.$text-accent;
-    border-radius: 50%;
-}
-
-.icon-theme {
-    position: absolute;
-    margin: 0;
-    padding: 0;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-}
-
-.icon-theme-sun {
-    width: 2.2rem;
-    height: 2.2rem;
-}
-
-.icon-theme-moon {
-    width: 1.8rem;
-    height: 1.8rem;
-}
 
 .actions__menu-link {
     text-decoration: none;

@@ -8,13 +8,14 @@
 
 html {
     font-size: 10px;
-    background-color: variables.$bacground-page;
+    background-color: var(--background-page);
+    transition: all 0.9s ease;
 }
 
 body {
     @extend %font-primary;
     font-size: 1.6rem;
-    color: variables.$text-primary;
+    color: var(--text-primary);
 }    
 
 h1 {
@@ -40,7 +41,7 @@ h3 {
 }
 
 .accent {
-    color: variables.$text-accent;
+    color: var(--text-accent);
 }
 
 .medium {
@@ -53,7 +54,10 @@ h3 {
 
 a, .link-and-button {
     @include mixins.font(1.6rem, 150%);
-    color: variables.$text-primary;
+}
+
+a {
+    color: var(--text-primary);
 }
 
 .burger-link {
@@ -61,7 +65,7 @@ a, .link-and-button {
 }
 
 .container {
-    color: variables.$text-inverse;
+    color: var(--text-inverse);
     border-radius: 4.0rem;
     padding: 10.0rem;
     

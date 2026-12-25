@@ -1,8 +1,84 @@
 @use "../abstracts/variables";
 @use "../abstracts/placeholders";
+                                    // header menu_theme
 
+
+
+.actions__pagination-buttons-theme {
+    margin: 0;
+    padding: 3px;
+    width: 8.8rem;
+    $height: 4.4rem;
+    height: $height;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    border: 0.1rem solid var(--border-primary);
+    border-radius: calc(($height)/2);
+}
+
+#theme-switcher {
+    display: none;
+    & ~ *:nth-child(2) {
+        cursor: default;
+        background-color: variables.$light-text-accent;
+        fill: variables.$light-text-inverse;
+        
+    }
+    & ~ *:nth-child(3) {
+        fill: variables.$light-text-primary;
+        cursor: pointer;
+        &:hover {
+            fill: variables.$light-text-inverse;
+            background-color: variables.$dark-border-primary;
+        }
+    }
+}
+
+#theme-switcher:checked {
+    & ~ *:nth-child(2) {
+        cursor: pointer;
+        fill: variables.$dark-text-primary;
+        background-color: transparent;
+        &:hover {
+            background-color: variables.$dark-background-container;
+        }
+    }
+    & ~ *:nth-child(3) {
+        cursor: default;
+        fill: variables.$dark-text-inverse;
+        background-color: variables.$dark-text-accent;
+    }
+}
+
+.button-theme {
+    width: 3.6rem;
+    height: 3.6rem;
+    background-color: transparent;
+    color: inherit;
+    border: none;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.button-theme__sun {
+    width: 2.2rem;
+    height: 2.2rem;
+}
+
+.button-theme__moon {
+    width: 1.8rem;
+    height: 1.8rem;
+}
+
+
+                                    // products slider
 .slider__button-prev, 
 .slider__button-next {
+    @extend %button-body;
     display: block;
     cursor: pointer;
     // position: relative;
@@ -10,21 +86,20 @@
     align-self: center;
     width: 60px;
     height: 60px;
-    border: 1px solid variables.$border-inverse;
     border-radius: 50%;
     background-color: transparent;
 }
 
 .button-prev__body {
-    @extend %button-body;
+    @extend %slider-button-arrow;
     &::before {
-        @extend %button-body-add;
+        @extend %slider-button-arrow-add;
         top: 3.5px;
         right: 5px;
         transform: rotate(45deg);
     }
     &::after {
-        @extend %button-body-add;
+        @extend %slider-button-arrow-add;
         top: -3.5px;
         right: 5px;
         transform: rotate(-45deg);
@@ -32,17 +107,80 @@
 }
 
 .button-next__body {
-    @extend %button-body;
+    @extend %slider-button-arrow;
     &::before {
-        @extend %button-body-add;
+        @extend %slider-button-arrow-add;
         top: -3.5px;
         right: -2px;
         transform: rotate(45deg);
     }
     &::after {
-        @extend %button-body-add;
+        @extend %slider-button-arrow-add;
         top: 3.5px;
         right: -2px;
         transform: rotate(-45deg);
     }
+}
+
+                                    // mobile-app store
+.button-store {
+    @extend %button-body;
+    min-width: 20.0rem;
+    height: 6.4rem;
+    padding: 0 2rem;
+    background-color: transparent;
+    border-radius: 3.2em;
+    text-decoration: none;
+    display: inline-flex;
+    flex-direction: row;
+    gap: 0.8em;
+    justify-content: flex-start;
+    align-items: center;
+    &:nth-child(n + 2) {
+        margin-left: 2rem;
+    }
+    
+    
+}
+
+.button-store__icon {
+    width: 3.6rem;
+    height: 3.6rem;
+    & > * {
+        pointer-events: none;
+    }
+
+}
+
+.button-store__description {
+    margin: 0;
+    padding: 0;
+    & > * {
+        margin: 0;
+        padding: 0;
+    }
+}
+
+                                    // footer social
+.social {
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    gap: 1.2rem;
+}
+
+.social__icon {
+    @extend %button-body-inverse;
+    width: 6rem;
+    height: 6rem;
+    border-radius: 50%;
+    position: relative;
+}
+
+.social__svg {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(30%, 30%);
+    pointer-events: none;
 }

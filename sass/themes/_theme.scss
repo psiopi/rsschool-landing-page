@@ -1,0 +1,25 @@
+@use "../abstracts/variables";
+
+:root {
+//colors-white-theme
+    --text-primary: #{variables.$light-text-primary};
+    --text-inverse: #{variables.$light-text-inverse};
+    --text-accent: #{variables.$light-text-accent};
+    --background-page: #{variables.$light-background-page};
+    --background-container: #{variables.$light-background-container};
+    --background-overlay: #{variables.$light-background-overlay};
+    --border-primary: #{variables.$light-border-primary};
+    --border-inverse: #{variables.$light-border-inverse};
+}
+
+[data-theme="dark"] {
+//colors-dark-theme
+    --text-primary: #{variables.$dark-text-primary};
+    --text-inverse: #{variables.$dark-text-inverse};
+    --text-accent: #{variables.$dark-text-accent};
+    --background-page: #{variables.$dark-background-page};
+    --background-container: #{variables.$dark-background-container};
+    --background-overlay: #{variables.$dark-background-overlay};
+    --border-primary: #{variables.$dark-border-primary};
+    --border-inverse: #{variables.$dark-border-inverse};
+}

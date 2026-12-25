@@ -1,23 +1,44 @@
-@use "../abstracts/variables";
+// @use "../abstracts/variables";
 
 %font-primary {
     font-family: 'Inter', Verdana, sans-serif;
 }
 
 %button-body {
+    color: var(--text-primary);
+    border: 0.1em solid var(--border-inverse);
+    &:hover {
+        color: var(--text-inverse);
+        background-color: var(--background-container);
+        border-color: var(--background-container);
+    }
+}
+
+%button-body-inverse {
+    color: var(--text-inverse);
+    border: 0.1em solid var(--border-primary);
+    &:hover {
+        color: var(--text-primary);
+        background-color: var(--background-page);
+        border-color: var(--background-page);
+    }
+}
+
+%slider-button-arrow {
     position: relative;
     width: 14px;
     height: 1px;
-    background-color: variables.$border-inverse;
+    background-color: currentColor;
     border-radius: 1px;
     margin: 0 auto;
 }
 
-%button-body-add {
+%slider-button-arrow-add {
     content: '';
     position: absolute;
     width: 10px;
     height: 1px;
     border-radius: 999px;
-    background-color: variables.$border-inverse;
+    background-color: currentColor;
 }
+

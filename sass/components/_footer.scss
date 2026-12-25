@@ -1,7 +1,7 @@
 @use "../abstracts/variables";
 
 .footer__container {
-    background-color: variables.$bacground-container;
+    background-color: var(--background-container);
     display: flex;
     flex-direction: row;
     justify-content: space-between;
@@ -9,39 +9,9 @@
     gap: 10.0rem;
 }
 
-.social {
-    display: flex;
-    flex-direction: row;
-    justify-content: start;
-    gap: 1.2rem;
-}
-
-.social__icon {
-    width: 6rem;
-    height: 6rem;
-    border: 0.1rem solid variables.$border-primary;
-    border-radius: 50%;
-    position: relative;
-}
-
-.social__svg {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    pointer-events: none;
-}
-
-.contact {
-   
-}
-
 .contacts__items {
     & > * {
         list-style: none;
-        // & > * {
-            
-        // }
     }
     & > *:nth-child(n + 2) {
         margin-top: 1.6rem;
@@ -50,11 +20,9 @@
 
 .contact__link {
     text-decoration: none;
-    color: variables.$text-inverse;
+    color: var(--text-inverse);
     & > * {
         display: inline-block;
-        
-
     }
     & > :first-child {
         width: 2rem;
@@ -62,5 +30,8 @@
         margin: 0 0.8rem 0 0;
         pointer-events: none;
         vertical-align: baseline;
+    }
+    &:hover {
+        border-bottom: 0.2rem solid currentColor;
     }
 }
